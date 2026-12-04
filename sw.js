@@ -1,6 +1,6 @@
 /* WINDMILL Client Orders app: works offline, always loads the newest version when online */
-const C = "wco-v2";
-const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
+const C = "wco-v3";
+const CORE = ["./", "./index.html", "./manifest.webmanifest", "./orders-192.png", "./orders-512.png", "./orders-180.png"];
 self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(CORE))); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== C).map(x => caches.delete(x)))).then(() => self.clients.claim())); });
 self.addEventListener("fetch", e => {
