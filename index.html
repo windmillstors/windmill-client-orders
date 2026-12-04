@@ -307,6 +307,119 @@ html[data-th=d] .seg button.on{background:#2A241C;color:#F3ECE0;box-shadow:0 1px
 .js{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
 .js i{display:block;height:34px;border-bottom:1px solid #17130F}.js span{display:block;font-size:9px;color:#888;margin-top:3px}
 .jf{margin-top:24px;font-size:9px;color:#888;text-align:center;letter-spacing:.06em}
+.jo tr.st td{font-weight:700;background:#F6F1E8;border-bottom:1px solid #ccc}
+/* ===== Production Display ===== */
+body.kdsm{background:#0D0B09!important;color:#F3ECE0}
+body.kdsm #main{max-width:none;padding:0 14px calc(100px + env(safe-area-inset-bottom))}
+body.kdsm.kfs #main{padding-bottom:16px}body.kdsm.kfs .nav{display:none}
+.kbar{display:flex;align-items:center;gap:12px;padding:calc(14px + env(safe-area-inset-top)) 4px 12px;position:sticky;top:0;z-index:5;background:linear-gradient(#0D0B09 70%,rgba(13,11,9,0))}
+.kbt{flex:1;min-width:0}.kbt small{display:block;font:600 10px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:#C9A063}
+.kbt b{display:block;font:600 26px/1.1 var(--serif);color:#F6EEDD}
+.kclock{font:600 20px var(--mono);color:#F6EEDD;white-space:nowrap}
+.kib{width:42px;height:42px;border-radius:12px;border:1px solid rgba(212,168,99,.25);color:#D4AE6E;display:grid;place-items:center;flex:none}
+.ktabs{display:flex;gap:6px;margin-bottom:12px}
+.ktabs button{flex:1;height:46px;border-radius:13px;border:1px solid rgba(212,168,99,.18);color:#B8AA95;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;gap:7px;background:#16130F}
+.ktabs button i{font-style:normal;min-width:24px;height:24px;border-radius:12px;display:grid;place-items:center;font-size:12px;background:rgba(255,255,255,.08);color:#F6EEDD;padding:0 6px}
+.ktabs button.on{color:#17130F;border-color:transparent}
+.ktabs .kn.on{background:#E8B866}.ktabs .kc.on{background:#8DB6E0}.ktabs .kr.on{background:#6CC193}
+.ktabs button.on i{background:rgba(0,0,0,.18);color:#17130F}
+.kcols{display:block}
+.kcol{display:none}.kcol.on{display:block}
+.kch{display:none}
+.kt{background:#1A1611;border:1px solid rgba(212,168,99,.16);border-radius:18px;margin-bottom:12px;overflow:hidden;box-shadow:0 18px 36px -24px #000;transition:transform .22s,opacity .22s;border-top:5px solid #E8B866}
+.kc .kt{border-top-color:#8DB6E0}.kr .kt{border-top-color:#6CC193}
+.kt.out{transform:translateX(40px);opacity:0}
+.kt.fresh{animation:kflash 1.6s ease-in-out 5}
+@keyframes kflash{50%{box-shadow:0 0 0 4px rgba(232,184,102,.85),0 0 40px rgba(232,184,102,.35)}}
+.kh{display:flex;align-items:center;gap:8px;padding:11px 12px 0 14px}
+.kno{font:700 18px var(--mono);color:#F6EEDD}
+.kage{margin-left:auto;display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:700;color:#B8AA95;background:rgba(255,255,255,.06);padding:5px 9px;border-radius:99px}
+.kage.warm{color:#17130F;background:#E8B866}.kage.late{color:#fff;background:#C0432B}
+.kx{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#B8AA95;border:1px solid rgba(255,255,255,.1)}
+.kcl{font:600 25px/1.15 var(--serif);color:#F6EEDD;padding:8px 14px 2px;overflow-wrap:anywhere}
+.kits{padding:6px 14px 2px}
+.ki{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-top:1px dashed rgba(255,255,255,.1)}
+.ki:first-child{border-top:0}
+.ki b{font:700 19px/1.2 var(--mono);color:#E8C987;white-space:nowrap;min-width:108px}
+.ki span{font-size:16.5px;font-weight:600;color:#F3ECE0;line-height:1.3;min-width:0;overflow-wrap:anywhere}
+.ki em{display:flex;align-items:center;gap:6px;font-style:normal;font-size:12.5px;font-weight:600;color:#B8AA95;margin-top:3px}
+.ki em .sq{width:12px;height:12px}
+.knote{display:flex;gap:8px;align-items:flex-start;margin:8px 14px 0;padding:9px 11px;border-radius:11px;background:#E8B866;color:#17130F;font-weight:700;font-size:14px;line-height:1.35}
+.knote svg{flex:none;margin-top:1px}
+.kft{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:10px 14px 0;font-size:13px;font-weight:600;color:#D9CDB8}
+.kft span{display:inline-flex;align-items:center;gap:6px}
+.kby{padding:3px 14px 0;font-size:11.5px;color:#8F8372}
+.kgo{display:flex;align-items:center;justify-content:center;gap:8px;width:calc(100% - 24px);margin:12px;height:54px;border-radius:14px;font-size:17px;font-weight:800;letter-spacing:.01em;color:#17130F;background:#E8B866}
+.kc .kgo{background:#8DB6E0}.kr .kgo{background:#6CC193}
+.kempty{text-align:center;color:#8F8372;font-size:15px;padding:46px 10px;border:1px dashed rgba(255,255,255,.1);border-radius:18px}
+@media (min-width:860px){
+ .ktabs{display:none}
+ .kcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+ .kcol{display:block!important;background:rgba(255,255,255,.025);border-radius:20px;padding:10px;min-height:60vh}
+ .kch{display:flex;align-items:center;gap:8px;padding:4px 6px 12px}
+ .kch b{font:600 22px var(--serif);color:#F6EEDD;flex:1}
+ .kch i{font-style:normal;min-width:30px;height:30px;border-radius:15px;display:grid;place-items:center;font-weight:800;color:#17130F;background:#E8B866}
+ .kc .kch i{background:#8DB6E0}.kr .kch i{background:#6CC193}
+}
+body.kdsm .nav{background:rgba(20,17,14,.95);border-color:rgba(212,168,99,.18)}
+body.kdsm .nv{color:#8F8372}body.kdsm .nv.on{color:#D4AE6E}
+body.kdsm .fab{background:var(--goldg);color:#17130F;border-color:#1A1611}
+
+body.kdsm .sq.k{border-color:#6b6256}
+@media (max-width:480px){.kbt small{display:none}.kbt b{font-size:22px;white-space:nowrap}.kclock{font-size:16px}.kib{width:38px;height:38px}.kbar{gap:8px}.ki b{min-width:92px;font-size:17px}.kcl{font-size:23px}}
+.tg.sdt{border-color:#BFD3EA;color:#2F5A86;background:#EEF4FB;display:inline-flex;align-items:center;gap:4px}
+html[data-th=d] .tg.sdt{border-color:rgba(141,182,224,.35);color:#8DB6E0;background:rgba(141,182,224,.1)}
+.ksd{display:inline-flex;align-items:center;gap:6px;margin:8px 14px 0;padding:4px 10px;border-radius:99px;background:rgba(141,182,224,.15);color:#8DB6E0;font-size:12px;font-weight:700}
+.kpop{position:fixed;right:0;top:46%;z-index:30;display:flex;flex-direction:column;align-items:center;gap:3px;padding:12px 9px 12px 11px;border-radius:16px 0 0 16px;background:#8DB6E0;color:#17130F;box-shadow:-10px 10px 30px -12px rgba(0,0,0,.8);animation:kpop .5s cubic-bezier(.2,1.4,.4,1)}
+.kpop b{font:800 20px/1 var(--sans)}.kpop span{font-size:9.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;writing-mode:vertical-rl;transform:rotate(180deg);margin-top:4px}
+.kpop.none{display:none}
+@keyframes kpop{from{transform:translateX(100%)}to{transform:none}}
+.kdim{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:44;opacity:0;pointer-events:none;transition:opacity .25s}.kdim.on{opacity:1;pointer-events:auto}
+.kdr{position:fixed;top:0;right:0;bottom:0;width:min(430px,90vw);z-index:45;background:#15120F;border-left:1px solid rgba(141,182,224,.3);transform:translateX(102%);transition:transform .3s cubic-bezier(.2,.8,.2,1);overflow:auto;padding:calc(16px + env(safe-area-inset-top)) 14px 24px;box-shadow:-30px 0 60px -20px #000}
+.kdr.on{transform:none}
+.kdh{display:flex;align-items:center;gap:10px;margin-bottom:10px}.kdh div{flex:1}.kdh small{display:block;font:600 10px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#8DB6E0}.kdh b{font:600 25px var(--serif);color:#F6EEDD}
+.kdg{display:flex;justify-content:space-between;align-items:baseline;font:600 19px var(--serif);color:#F6EEDD;margin:16px 2px 8px}.kdg span{font:700 11.5px var(--sans);color:#8DB6E0;text-transform:uppercase;letter-spacing:.08em}
+.kds2{background:#1E1A15;border:1px solid rgba(255,255,255,.07);border-left:4px solid #8DB6E0;border-radius:14px;padding:11px 12px;margin-bottom:9px}
+.kd1{display:flex;justify-content:space-between;gap:8px}.kd1 b{font:600 19px/1.2 var(--serif);color:#F6EEDD;overflow-wrap:anywhere}.kd1 span{font:700 13px var(--mono);color:#B8AA95}
+.kd2{margin-top:6px;font-size:14px;font-weight:600;color:#E8C987;line-height:1.45}
+.kd3{margin-top:5px;font-size:11.5px;color:#8F8372}
+.kd4{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:10px}
+.kd4 button{height:40px;border-radius:11px;border:1px solid rgba(255,255,255,.14);color:#D9CDB8;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:6px}
+.kd4 button.g{background:#8DB6E0;color:#17130F;border-color:transparent}
+/* D — Refined: champagne gold, slate, sage on warm charcoal (muted, matched) */
+:root{--kg:#C9A86A;--kgs:rgba(201,168,106,.14);--ks:#93A5B5;--kss:rgba(147,165,181,.13);--kv:#9DB096;--kvs:rgba(157,176,150,.13);--kbg:#121010;--kcard:#1B1815;--kline:rgba(239,232,220,.08);--kt1:#EFE8DC;--kt2:#B9AF9F;--kt3:#857B6D}
+body.kdsm{background:var(--kbg)!important}
+.kbar{background:linear-gradient(var(--kbg) 70%,rgba(18,16,16,0))}
+.kbt small{color:var(--kg)}.kbt b,.kclock,.kcl,.kno,.kch b{color:var(--kt1)}
+.kib{border-color:var(--kline);color:var(--kt2)}.kx{border-color:var(--kline);color:var(--kt3)}
+.kcol{background:transparent!important;border:1px solid var(--kline)}
+.kch i{background:var(--kgs)!important;color:var(--kg)!important;font-weight:700}.kc .kch i{background:var(--kss)!important;color:var(--ks)!important}.kr .kch i{background:var(--kvs)!important;color:var(--kv)!important}
+.kt{background:var(--kcard);border:1px solid var(--kline);border-top:2px solid var(--kg);box-shadow:none;border-radius:16px}
+.kc .kt{border-top-color:var(--ks)}.kr .kt{border-top-color:var(--kv)}
+.kt.fresh{animation:kflash2 1.8s ease-in-out 4}
+@keyframes kflash2{50%{box-shadow:0 0 0 1px var(--kg),0 0 28px rgba(201,168,106,.25)}}
+.ki{border-top-color:var(--kline)}.ki b{color:var(--kt1);font-weight:600}.ki span{color:var(--kt1);font-weight:500}.ki em,.kby{color:var(--kt3)}.kft{color:var(--kt2);font-weight:500}
+.kage{background:transparent;border:1px solid var(--kline);color:var(--kt2);font-weight:600}
+.kage.warm{background:transparent;border-color:rgba(201,150,78,.5);color:#D0A35E}.kage.late{background:transparent;border-color:rgba(181,87,75,.6);color:#D07A6C}
+.knote{background:var(--kgs);color:var(--kt1);font-weight:600;border:1px solid rgba(201,168,106,.3)}.knote svg{color:var(--kg)}
+.kgo{background:var(--kg);color:#16130F;font-weight:700;font-size:16px;box-shadow:none;height:50px;border-radius:12px}
+.kc .kgo{background:var(--ks);color:#121416}.kr .kgo{background:var(--kv);color:#121512}
+.ktabs button{background:transparent;border-color:var(--kline);color:var(--kt2)}
+.ktabs .kn.on{background:var(--kgs);color:var(--kg);border-color:rgba(201,168,106,.45)}.ktabs .kc.on{background:var(--kss);color:var(--ks);border-color:rgba(147,165,181,.45)}.ktabs .kr.on{background:var(--kvs);color:var(--kv);border-color:rgba(157,176,150,.45)}
+.ktabs button.on i{background:rgba(255,255,255,.08);color:inherit}
+.ksd{background:var(--kss);color:var(--ks)}
+.kpop{background:#24211D;color:var(--ks);border:1px solid rgba(147,165,181,.4);border-right:0;box-shadow:-10px 10px 30px -12px #000}
+.kdr{background:#161412;border-left-color:var(--kline)}.kdh small,.kdg span{color:var(--ks)}.kds2{background:var(--kcard);border-left-color:var(--ks)}.kd2{color:var(--kt1)}.kd4 button.g{background:var(--ks);color:#121416}
+body.kdsm .nav{background:rgba(22,20,18,.96);border-color:var(--kline)}body.kdsm .nv{color:var(--kt3)}body.kdsm .nv.on{color:var(--kg)}body.kdsm .fab{background:var(--kg);color:#16130F;border-color:#1B1815}
+body.kdsm .sq.m{background:var(--kg)}
+/* light app: matched status colours */
+.s-n{background:#F4EDDD;color:#8C6A2C}.s-c{background:#E8EDF1;color:#4E6274}.s-p{background:#E6ECE8;color:#4D6A5E}.s-o{background:#E9EEE5;color:#56704F}.s-d{background:#ECE8E1;color:#4A443C}.s-x{background:#F2E6E3;color:#9A4E43}
+.tg.sdt{border-color:#CBD5DE;color:#4E6274;background:#EFF2F5}
+html.kiosk .nav{display:none!important}
+html.kiosk body.kdsm #main{padding-bottom:20px}
+html.kiosk body{background:#121010!important}
+html.kiosk #spl{background:#121010;color:#EFE8DC}
+body.kdsm .sh .pan{--card:#1B1815;--card2:#24201B;--ink:#EFE8DC;--ink2:#CFC4B3;--mu:#958A7A;--ln:rgba(239,232,220,.08);--ln2:rgba(239,232,220,.16);--bg2:#24201B;--fld:#151311;--acbg:rgba(201,168,106,.12);--acln:rgba(201,168,106,.35);--ac:#C9A86A;--dk:#C9A86A;--dkt:#16130F;background:#1B1815;color:#EFE8DC;border-top:1px solid rgba(239,232,220,.08)}
 
 </style>
 </head>
@@ -321,7 +434,7 @@ html[data-th=d] .seg button.on{background:#2A241C;color:#F3ECE0;box-shadow:0 1px
 <script>
 /* ===== WINDMILL – Client Orders ===== */
 /* Firebase: Realtime Database URL (no trailing slash) and Web API key. Empty = this device only (demo) */
-var CLOUD="https://client-order-windmil-default-rtdb.firebaseio.com",KEY="AIzaSyDfFT4nJEZ5WY57KZcRiXvuR-jU3bT7_ss",AUTH=0,EMD="@orders.windmill.app",APPV="1.1";
+var CLOUD="https://client-order-windmil-default-rtdb.firebaseio.com",KEY="AIzaSyDfFT4nJEZ5WY57KZcRiXvuR-jU3bT7_ss",AUTH=0,KIOSK=0,EMD="@orders.windmill.app",APPV="1.5";
 var CC_SEED=["02 Café", "1980(Alsulthan)", "1Million", "2 U Juice", "33 Degree Café", "42 Café", "50Th Café", "60 Second Café", "668 Café", "777 Brew Coffee And Beans", "77Cafe", "78 Lounge Café", "A I Q Restaurant", "Abaad Cafe", "Accent Café", "Ada", "After Rain Spa Ledies Saloon", "Al Decha Café", "Al Fakhama Sweets", "Al Khaleej Hospitality", "Al Meghawi Café", "Al Mihmas Coffee Trading", "Al Talah Beauty & Spa Center", "Albahjah Dates", "Ali", "All Moment Coffee Shop", "All Saaf Café", "Allure Café", "Almenhaz Coffee Supplies", "Almihmas Coffee Trading", "Alrube Alraaqia Trad", "Amethyst Café", "Andorra", "Anook Café", "Antique Le Camino Café", "Apaart", "Apex Fitness Gym", "Apres Restaurant", "Araqat Almaadhi", "Arkaya Art Studio", "Armed Force Co-op Society", "Aro Café", "Aside Café", "ATIO Eatery Café", "Atypical Cafe", "Auguste Café", "Ava Cafee", "Baaz Café", "Baital Al Zaeem Cafe", "The Barn Brew Café", "Based Café", "Baunilha Bakery", "Bazerkan", "Bbrewr Café", "Bean House Coffe Sale", "Beanistry Café", "Becarto Café", "Belle Melange For Dessert", "Berry Blossom", "Best Moments Events Branch", "Besties Nails And Spa", "Between Two Palms Coffee", "Beyond The NeighbourHood", "Bin Al Jsreen", "Bird Cafe", "Black Out", "Blanc Peak Café", "Blended Café", "Blue Speciality Café", "Bncafe", "Bolonia Café", "Boss Cuisine", "Both Café", "Breen Cafe", "Brew Corner Café", "Brew Origin Café", "Brewe Café", "Brisk Corner Café", "Brown Sugar", "Bun Alkaif", "Buro Speciality Coffee", "The Busy Bean", "BYM3 Café", "Cactus Café", "Café 2.0", "Café Au Lait Cold & Hot Beverages", "Cafe Au Lait Cold And Hot Drinks", "Café Capricorn", "Cafemize Specialty", "Calicut Easter General Trading", "Calm And Co Fitness Club", "Calma Spa", "Carramore Cafe", "Casual Café", "Celeste Café", "Chain Café", "Cibo Café", "City Avenue Shhopping Center", "Cloud Café", "Coated By Zawya Café", "Coffee Zero Three", "Coffies", "Community Café", "Community Corner Café", "Como Café", "Como Lounge Snack Selling Est", "Concept Café", "Cookies Break", "Corazon Coffee", "Corto Restaurant & Coffee Shop", "The Cottage Bakehouse Sweets", "Could Be Flowers & Café", "Cro Bakery And Café", "Cup And Cone Café", "Cup Collective Café", "Cupcollective Café", "Damas Henna Beauty", "Dar Al Hasad Café", "Dark Lab", "Dark Room Play Ground", "Dash Speciality Coffee", "Dawn Café", "De 19th Café", "De Rose Café", "Dear Matcha Cafe", "Decaf Dessert And Coffee Lab", "Delor Café", "Different Way Balace Café", "Disparo Café", "Door-Four Cafe", "Doum House Cafe", "Dour Four Café", "Dr . Tabrizi Dental Clinic", "Dunes Café", "E18", "E18 Café Branch 2", "E22", "Effort Café", "Efort Café", "Elen Flowers", "Eleven Café Branch", "Enclave Café", "Escena Café", "Esproses Café", "Esspology Café", "Event", "Everbloom Chocolate & Flower Botique", "Everywhere Café", "Excelsa Restaurant&café", "F60 Café", "Faba Café", "Falcon Aviation", "Feathers Café", "Few Coffee For All Drinks", "Filter Coffee", "Finyan Coffee", "Flass Cold And Hot Beverages", "Flo Café", "Fold Bake House", "Four Board Game Café", "The Fourth Café", "Fport Café", "French Café", "Fresh Home Made Cookies Pastry", "Fronds Café", "Fyn Speciality Coffee", "Gastein Café", "Gathr House Café", "Gazelle Coffee Roaster", "Gerfa Café", "Ghaf Speciality", "Ghaf Speciality Café", "Gloss Up Salon", "Good Neighbor Speciality Coffee", "Grandmas House Toys", "Green Hale Café & Restaurant", "Gs Mopa", "H 7 Speciality Coffee", "Hakuna Matcha Cha", "Har 2026 Café", "Harbor Brew Cafe", "Hart Café", "Haseel Café", "The Haus Café", "Have Coffee", "Hedge Speciality Coffe", "Helal Abdulla", "Hesh&Fresh Restaurant", "Hidden House Speciality Café", "Hint Café", "Homt Café", "Hoop Deserts And Shakes", "Hoshi Cafee", "Hues&Aura Snacks", "I R D K Cafe", "Important Café", "Intended Café", "Irvine Café", "James Cafe", "Just Another Café", "KAFA Culture Café", "Kanso Coffee", "Karak Al Sabeenat Cafeteria", "Kays Kreamery Restaurant", "Khutwa Speciality Coffee", "Kibun Café", "Knot Bakehouse Cafe", "La Pianta Cafe", "La Royale Flanerie Bakery", "Labresso Coffee", "Laloca Cafe And Lounge", "Laloca Lounge Restaurant", "Laloca Restaurant", "Lamarz Café", "Lanigiro Sweets & Candies Preparing", "Last Yard Café", "Latte Plus AE Café", "Latte Plus Coffee", "Le Chateau Restaurant", "Le Maya Center And Spa", "Le Pause For Cold And Hot Drinks", "Leem Café", "Level Up Café", "Lga Café", "Lightining Café", "Limited Culinary Restaurant", "Little Flower Resturant", "The Liwan Cafe", "Load Ur Mind Café", "Local Brewed For Hot & Cold Drinks", "The Location Café", "Lorena Café", "Luscious Delight Café", "Luyo Snacks", "M Shot Café", "M3 Trading", "Malfaa And Mouthful Restaurant", "Manoir Du Café", "Manzil Downtown Rest.", "Manzil Downtown Restaurant", "Marina Of Taste Trading", "Masashill Restaurant", "Masiss Café", "Mayar Coffee Shop", "Melanges Café", "Memo Food Café", "Merchant Services", "Mermaid Bites Snacks", "Mirqab Alkayf Cafeteria", "Mist Café", "Moc Coffee", "Mohammed Bin Karam Café", "Mohammed Bin Karam Café Oman", "Mohammed Bin Karam Café Sharjah", "Mood Rich Café", "Moon Light", "Mr Mohammed", "Mulhem Cafe Specialty", "Mulhen Cafe", "Musaed Foods", "Mushroom Restaurant", "My July Café & Flowers", "Natateef", "Nawa Café", "NAZ Speciality Café", "Nazariat Albuni Coffee", "Nazzaro Bakery And Café", "Neighbourhood Roastery", "Next Window Café", "No.13 For Desserts & Popular Cuisine", "Nomas Coffee Sale", "Nut Cafe And Lounge", "Nuwa Sweets", "O Two Caffe", "O2 Café", "Ocean Beauty Center", "Olas Café", "Olden Caffe", "One Eighty Café", "The One Flowers Branch 01", "Onward For Cold & Hot Beverages", "Opila Prepare Sweets", "Option Specialty Café", "Opulent Café", "Orgn Café", "The Ories Café", "Oryx For Snack", "Otg Superfoods For Pastry Preparing", "Otter Café", "Paddock Boutique General Trading", "Palm Café", "Pantone Turquoise Cafeteria", "Parch Café", "Peony Blossom Gifts", "The Perk Café", "Petunia Café", "Plodove Alain", "Polka Cafe", "Puff Café", "Qatarat Alqahwah Café", "Qave Café", "Quotes Restaurant", "Qup Cafe", "Qutuf Café", "Rabdan Cafe Café", "Raiz Café", "Retro 99 Burger Café", "Retro Bakery", "Revive Health Club", "Rich Grounds For Coffee Trading", "Ritual Café", "Rivr Café", "Rober Taste Sweets", "Rooted Speciality Coffee", "ROQ Café", "Rove House Café", "Rover Coffee", "Rubas Café", "Rue8", "Rue8 Café", "S S Spanish Shot Café", "S3 Café", "Sal Cafe", "Sama Hail Farq Trading", "Samra By S Café", "Saq Café", "Scissor Touch Salon", "Score Highe Gen.", "Sea La Vie", "Sesame Café", "Settel Specialty Snacks", "Shape Restaurant", "Sheen Café", "Sip & Float Café", "The Sip And Sweet Café", "Sip Café", "Sip Coffee", "Sips Coffee Café", "SKW Café", "Slay Flour Box Pastry", "Snow Pops Café", "Soft", "Soul By BK Café", "Soul Café", "Spartan Café", "The Spectre Cafe House", "Spin", "Split Flower", "Storm", "Street 27 Cafe", "Sudd Café", "Surround Cafe", "Take Restaurant", "Taken Coffee Shop Est", "Tend Café", "TH Snoop Cold & Hot Bevarages", "Thea Café", "Theories Café", "Theory House Coffee", "Thiago&Co", "Thrive Speciality Coffee", "Tierra Café", "Tierra Specialty Coffee", "Tild Bake House Café", "Tolon Tailering & Embroidery", "Tonka Cafe", "Toucan Café", "Town Restaurant And Café", "Tre Café", "Treatd Snacks", "Trove Café", "Turath Projects", "Two Hand Café", "Typing Coffee Shop", "The Valley Speciality Coffee", "Velvet Chocolate Sweets", "Vera Coffee Roasters", "Vert Speciality Coffee", "Vexa Coffee", "Via 50 Cafe", "Vie Café Flowers & Sweets", "Vine Communities", "Vio Sweet Sweet", "Vue Café", "Wahed Wa Stine Dessert", "Website", "Where Else Café", "WhereElse Café", "White Camel Coffee", "White Penguin Specialty Coffee", "Whitedeer", "X-Bloom Café", "X Y Z Boutique Organization", "Yabers", "Yabers Specialty Coffee", "Ybalah Shayi", "Yora Café", "Zahrat Al Khaleej Café", "Zawya Café", "Zawya Ha Café"],CF_SEED=[["Brazil Cerrado", "Brazil"], ["Brazil Fine Cups", "Brazil"], ["Brazil Chocolate", "Brazil"], ["Ethiopia Hambela Guji", "Ethiopia"], ["Ethiopia Hambela Guji Filter", "Ethiopia"], ["Ethiopia Uraga Bekele", "Ethiopia"], ["Ethiopia Debaye", "Ethiopia"], ["Colombia Cauca", "Colombia"], ["Colombia Lychee", "Colombia"], ["Colombia Peachy Peach", "Colombia"], ["Colombia Coconut", "Colombia"], ["Colombia Peach Mango", "Colombia"], ["Colombia Blueberry", "Colombia"], ["Colombia Sweet Melon", "Colombia"], ["Colombia Pina Colada", "Colombia"], ["Colombia Bubble Brew", "Colombia"], ["Colombia Rosa Elena Natural", "Colombia"], ["Colombia Decaf", "Colombia"], ["Colombia Tobacco", "Colombia"], ["Colombia Red Wine", "Colombia"], ["Indonesia", "Single Origin"], ["Guatemala", "Single Origin"]];
 
 /* ---------- utils ---------- */
@@ -351,7 +464,7 @@ function lget(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse
 function lset(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 
 /* ---------- icons ---------- */
-var P={search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/>',plus:'<path d="M12 5v14M5 12h14"/>',check:'<path d="M20 6 9 17l-5-5"/>',x:'<path d="M18 6 6 18M6 6l12 12"/>',chev:'<path d="m15 18-6-6 6-6"/>',chev2:'<path d="m9 18 6-6-6-6"/>',down:'<path d="m6 9 6 6 6-6"/>',
+var P={clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/>',plus:'<path d="M12 5v14M5 12h14"/>',check:'<path d="M20 6 9 17l-5-5"/>',x:'<path d="M18 6 6 18M6 6l12 12"/>',chev:'<path d="m15 18-6-6 6-6"/>',chev2:'<path d="m9 18 6-6-6-6"/>',down:'<path d="m6 9 6 6 6-6"/>',
 list:'<path d="M8 6h13M8 12h13M8 18h9"/><circle cx="3.5" cy="6" r="1"/><circle cx="3.5" cy="12" r="1"/><circle cx="3.5" cy="18" r="1"/>',
 roast:'<path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><path d="M6 2v3M10 2v3M14 2v3"/>',
 store:'<path d="M3 9l1-5h16l1 5"/><path d="M4 9v11h16V9"/><path d="M9 20v-6h6v6"/>',chart:'<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>',gear:'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>',
@@ -370,12 +483,12 @@ var BAG={w:{n:"White Bag",s:"White"},m:{n:"Windmill Bag",s:"Windmill"},k:{n:"Bla
 var STK={m:{n:"Windmill Sticker",s:"Windmill Sticker"},o:{n:"Own Sticker",s:"Own Sticker"}},STKO=["m","o"];
 var DM={p:{n:"Pickup",d:"Client collects from the shop",ic:"bag"},d:{n:"Delivery With Driver",d:"Our driver",ic:"truck"},c:{n:"Delivery With Courier",d:"Courier company",ic:"box"}},DMO=["p","d","c"];
 var PM={cash:{n:"Cash",ic:"cash"},card:{n:"Card",ic:"card"},bank:{n:"Bank Transfer",ic:"bank"},mon:{n:"Monthly Payment",ic:"cal"}},PMO=["cash","card","bank","mon"];
-var STO=["n","c","r","p","o","d"],STN={n:"New",c:"Confirmed",r:"Roasting",p:"Packed",o:"On The Way",d:"Delivered",x:"Cancelled"};
-var STA={n:"Confirm Order",c:"Start Roasting",r:"Mark As Packed",p:"Send Out",o:"Mark As Delivered"};
+var STO=["n","c","p","o","d"],STN={n:"New",c:"Confirmed",r:"Confirmed",p:"Packed",o:"Sent",d:"Delivered",x:"Cancelled"};
+var STA={n:"Confirm Order",c:"Mark As Packed",r:"Mark As Packed",p:"Mark As Sent",o:"Mark As Delivered"};
 var ROLE={a:"Production Team",s:"Sales Team",r:"Production Team"};
 function stN(o,s){s=s||o.s;if(o.dm=="p"){if(s=="o")return"Ready For Pickup";if(s=="d")return"Picked Up"}return STN[s]||s}
 function stA(o){if(o.dm=="p"){if(o.s=="p")return"Ready For Pickup";if(o.s=="o")return"Mark As Picked Up"}return STA[o.s]}
-function nextS(s){var i=STO.indexOf(s);return i>=0&&i<STO.length-1?STO[i+1]:""}
+function nextS(s){if(s=="r")return"p";var i=STO.indexOf(s);return i>=0&&i<STO.length-1?STO[i+1]:""}
 
 /* ---------- state ---------- */
 var S={users:{},cl:{},od:{},cof:{},cfg:{}},U="",V="od",ARG="",HIST=[],LOADED=0;
@@ -474,7 +587,7 @@ function go(v,a,noPush){if(!noPush){HIST.push([V,ARG,scrollY]);try{history.pushS
 function back(){if(shOpen()){cs();return}try{history.back()}catch(e){popV()}}
 function popV(){var h=HIST.pop();if(!h){V="od";ARG="";render();return}V=h[0];ARG=h[1];render();scrollTo(0,h[2]||0)}
 addEventListener("popstate",function(){if(shOpen()){cs(1);try{history.pushState({d:HIST.length},"")}catch(e){}return}popV()});
-function home(){HIST=[];V="od";ARG="";render();scrollTo(0,0)}
+function home(){HIST=[];V=isP()?"kds":"od";ARG="";render();scrollTo(0,0)}
 
 /* ---------- sheet / confirm ---------- */
 var SHX=null;
@@ -487,16 +600,17 @@ function cfm(msg,yes,lab,red){sheet(sht("Please Confirm")+'<div class="shp" styl
 /* ---------- render ---------- */
 var RP=0;
 function soft(){var a=document.activeElement;if(shOpen()||(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))){RP=1;return}render(1)}
-function render(keep){var m=$("main"),y=scrollY;
+var VINIT=0;
+function render(keep){var m=$("main"),y=scrollY;if(U&&me()&&!VINIT){VINIT=1;if(V=="od"&&isP())V="kds"}if(KIOSK&&U&&me()){if(!isP()){$("main").innerHTML=kNoP();$("nv").innerHTML="";return}V="kds"}
  if(!U||!me()){if(U&&!me()&&!LOADED&&CLOUD){m.innerHTML='<div class="empty" style="padding-top:40vh">Loading…</div>';$("nv").innerHTML="";return}
   $("nv").innerHTML="";m.innerHTML=SETUP?vSetup():vLogin();return}
  var f=VW[V]||VW.od;var h;try{h=f(ARG)}catch(e){console.error(e);h='<div class="empty"><b>Something went wrong</b>'+esc(e.message)+'</div>'}
- m.innerHTML=h;nav();syncDot();if(keep)scrollTo(0,y);if(VAF[V])VAF[V]()}
+ m.innerHTML=h;document.body.classList.toggle("kdsm",V=="kds");nav();syncDot();if(keep)scrollTo(0,y);if(VAF[V])VAF[V]()}
 var VW={},VAF={};
-function nav(){var m=me(),t=[["od","list","Orders"],["rp","roast","Roast Plan"],["+"],["cl","store","Clients"],["st","gear","Settings"]];
- var nn=odL().filter(function(o){return o.s=="n"}).length,cur=({det:"od",new:"",cld:"cl",team:"st",cof:"st",rep:"st"})[V];if(cur===undefined)cur=V;
+function nav(){if(KIOSK){$("nv").innerHTML="";return}var m=me(),t=isP()?[["kds","grid","Display"],["od","list","Orders"],["+"],["br","chart","Beans"],["st","gear","Settings"]]:[["od","list","Orders"]].concat(isR()?[["br","chart","Beans"]]:[]).concat([["+"],["cl","store","Clients"],["st","gear","Settings"]]);
+ var nn=odL().filter(function(o){return o.s=="n"&&!(o.sd&&o.sd>ds())}).length,cur=({det:"od",new:"",cld:"cl",team:"st",cof:"st",rep:"st"})[V];if(cur===undefined)cur=V;
  $("nv").innerHTML=t.map(function(x){if(x[0]=="+")return'<button class="fab" aria-label="New Order" onclick="newOrder()">'+I("plus",26)+'</button>';
-  return'<button class="nv'+(cur==x[0]?" on":"")+'" onclick="'+(x[0]=="od"?"home()":"navTo('"+x[0]+"')")+'">'+I(x[1],22)+x[2]+(x[0]=="od"&&nn&&isR()?'<span class="bd">'+nn+'</span>':"")+'</button>'}).join("")}
+  return'<button class="nv'+(cur==x[0]?" on":"")+'" onclick="'+((x[0]=="od"&&!isP())||x[0]=="kds"?"home()":"navTo('"+x[0]+"')")+'">'+I(x[1],22)+x[2]+((isP()?x[0]=="kds":x[0]=="od")&&nn&&isR()?'<span class="bd">'+nn+'</span>':"")+'</button>'}).join("")}
 function navTo(v){HIST=[];go(v,"",1);try{history.pushState({d:0},"")}catch(e){}}
 function hdr(sm,t,opt){opt=opt||{};var m=me();return'<div class="hd">'+(opt.back?'<button class="bk" aria-label="Back" onclick="back()">'+I("chev",18)+'</button>':'<span class="mk" aria-hidden="true"></span>')+'<div class="t"><small>'+sm+'</small><h1>'+t+'</h1></div>'+(opt.right!=null?opt.right:'<span id="syd" class="chip" style="display:none"></span><button class="av" aria-label="Settings" onclick="navTo(\'st\')">'+esc(ini(m.n))+'</button>')+'</div>'}
 
@@ -541,7 +655,7 @@ function doLogin(){var u=lkey($("lu").value),pw=$("lp").value,b=$("lgb");if(!u||
  .catch(function(e){lmsg(e&&e.message&&!/fetch/i.test(e.message)?e.message:"Could not sign in. Check the internet connection")})
  .then(function(){var b2=$("lgb");if(b2){b2.disabled=false;b2.textContent="Sign In"}})}
 function logout(){cfm(Object.keys(Q).length?"Some changes have not uploaded yet (no internet). They upload the next time you sign in on this phone. Log out anyway?":"Log out of WINDMILL Client Orders?",doOut,"Log Out")}
-function doOut(){MGR=0;if(ES){try{ES.close()}catch(e){}ES=null}tclr();U="";lset("wo_u","");HIST=[];V="od";ARG="";cs();render()}
+function doOut(){MGR=0;VINIT=0;if(ES){try{ES.close()}catch(e){}ES=null}tclr();U="";lset("wo_u","");HIST=[];V="od";ARG="";cs();render()}
 
 /* ---------- team accounts (admin) ---------- */
 function mkAcct(x,pw,old){var base=lkey(x.u)||("user"+Date.now());
@@ -565,7 +679,7 @@ var RULES=!AUTH?JSON.stringify({rules:{".read":true,".write":true}},null,2):JSON
 var OF={m:"open",f:"all",d:ds(),q:"",mine:0};
 function hello(){var h=new Date().getHours();return h<12?"Good Morning":h<17?"Good Afternoon":"Good Evening"}
 function oCard(o,act){var g=oG(o),it=(o.it||[]);
- var tags=['<span class="tg g">'+DM[o.dm].n+'</span>'];if(o.dm!="p"&&o.dc)tags.push('<span class="tg g">+ Delivery Charge</span>');tags.push('<span class="tg">'+(o.pm=="mon"?"Monthly"+(o.iv?" · "+MONL[+o.iv.split("-")[1]-1]:""):PM[o.pm].n)+'</span>');
+ var tags=(o.sd&&o.s=="n"?['<span class="tg sdt">'+I("cal",11)+' Pack On '+dLabel(o.sd)+'</span>']:[]).concat(['<span class="tg g">'+DM[o.dm].n+'</span>']);if(o.dm!="p"&&o.dc)tags.push('<span class="tg g">+ Delivery Charge</span>');tags.push('<span class="tg">'+(o.pm=="mon"?"Monthly"+(o.iv?" · "+MONL[+o.iv.split("-")[1]-1]:""):PM[o.pm].n)+'</span>');
  var conf=o.h&&o.h.c&&o.s!="n"&&o.s!="x"?'<span class="ack">'+I("check",13)+'Confirmed by '+esc(uN(o.h.c.u).split(" ")[0])+'</span>':"";
  var nx=act&&isR()&&STA[o.s]?'<button class="sb2" onclick="event.stopPropagation();adv(\''+o.id+'\')">'+esc(stA(o))+'</button>':"";
  return'<div class="card oc" role="button" tabindex="0" onclick="go(\'det\',\''+o.id+'\')"><div class="top"><div class="cav">'+esc(ini1(o.cn))+'</div><div class="tt"><h3>'+esc(o.cn)+'</h3><div class="by">'+esc(uN(o.by))+' · '+(OF.m!="open"?tmS(o.t):whenS(o.t))+'</div></div><span class="sb s-'+o.s+'">'+esc(stN(o))+'</span></div>'
@@ -585,7 +699,7 @@ VW.od=function(){var m=me(),all=fOrders(),cnt={all:all.length};STO.concat("x").f
  if(OF.m=="day")h+='<div class="dnav"><button aria-label="Previous day" onclick="dStep(-1)">'+I("chev",18)+'</button><b>'+(td?"Today · ":"")+dLabel(OF.d)+'</b><button aria-label="Next day" onclick="dStep(1)"'+(td?' disabled style="opacity:.35"':"")+'>'+I("chev2",18)+'</button></div>';
  h+='<div class="stats"><button class="st'+(OF.f=="all"?" on":"")+'" onclick="OF.f=\'all\';render()"><b>'+cnt.all+'</b><span>Orders</span></button><div class="st"><b>'+kgS(kg)+'<small>kg</small></b><span>Coffee</span></div><button class="st'+(OF.f=="n"?" on":"")+'" onclick="OF.f=\'n\';render()"><b>'+cnt.n+'</b><span>To Confirm</span></button></div>';
  h+='<div class="inp srch">'+I("search",18)+'<input id="oq" placeholder="Search client, coffee or order no." value="'+esc(OF.q)+'" oninput="OF.q=this.value;clearTimeout(window.OQT);OQT=setTimeout(function(){render(1);var e=$(\'oq\');e.focus();e.setSelectionRange(e.value.length,e.value.length)},250)">'+(OF.q?'<button aria-label="Clear" onclick="OF.q=\'\';render()">'+I("x",16)+'</button>':"")+'</div>';
- var fs=[["all","All"]].concat((OF.m=="open"?["n","c","r","p","o"]:STO.concat("x")).map(function(s){return[s,STN[s]]}));
+ var fs=[["all","All"]].concat((OF.m=="open"?["n","c","p","o"]:STO.concat("x")).map(function(s){return[s,STN[s]]}));
  h+='<div class="pills">'+fs.map(function(f){return'<button class="pl'+(OF.f==f[0]?" on":"")+'" onclick="OF.f=\''+f[0]+'\';render()">'+f[1]+'<i>'+(cnt[f[0]]||0)+'</i></button>'}).join("")+'<button class="pl'+(OF.mine?" on":"")+'" onclick="OF.mine=OF.mine?0:1;render()">My Orders</button></div>';
  if(!l.length)h+='<div class="card empty"><b>'+(OF.q?"No Matches":OF.m=="open"?"All Clear":"No Orders")+'</b>'+(OF.q?"Try another name or coffee.":OF.m=="open"?"No open orders right now. Tap + to place a new order.":"No orders on this day.")+'</div>';
  else if(OF.m=="hist"){var last="";h+=l.slice(0,HN).map(function(o){var d=dOf(o.t),L="";if(d!=last){last=d;L='<div class="grp" style="margin:16px 2px 8px">'+(d==ds()?"Today · ":"")+dLabel(d)+' '+d.slice(0,4)+'</div>'}return L+oCard(o,1)}).join("");if(l.length>HN)h+='<button class="ob" onclick="HN+=40;render(1)">Show Older Orders · '+(l.length-HN)+' More</button>'}
@@ -599,7 +713,7 @@ VW.det=function(id){var o=S.od[id];if(!o)return hdr("Order","Not Found",{back:1}
  var g=oG(o),h=hdr("Order "+ono(o),esc(o.cn),{back:1,right:'<span class="sb s-'+o.s+'">'+esc(stN(o))+'</span>'});
  h+='<div class="card"><div style="display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--mu);flex-wrap:wrap"><span>By '+esc(uN(o.by))+' · '+whenS(o.t)+'</span><span>'+(o.it||[]).length+' Coffee · <b style="color:var(--ink)">'+kgS(g)+' kg</b></span></div>'
  +'<div class="its" style="margin-top:10px">'+(o.it||[]).map(function(x){return'<div class="it" style="padding:6px 0"><span><b style="font:600 14px var(--sans)">'+esc(x.fn)+'</b><small>'+esc(itTxt(x))+'</small><span class="mini"><span class="tg g">'+SZ[x.z].n+' Packs</span><span class="tg">'+BAG[x.b].n+'</span><span class="tg">'+STK[x.k].n+'</span></span></span><b>'+kgS(iG(x))+' Kg</b></div>'}).join("")+'</div>'
- +'<div class="kv" style="margin-top:14px"><div><small>Delivery</small><b>'+DM[o.dm].n+'</b></div><div><small>Delivery Charge</small><b>'+(o.dm=="p"?"—":o.dc?"Yes":"No")+'</b></div><div><small>Payment</small><b>'+PM[o.pm].n+'</b></div><div><small>Invoice Month</small><b>'+(o.pm=="mon"&&o.iv?ymL(o.iv):"—")+'</b></div></div>'
+ +'<div class="kv" style="margin-top:14px"><div><small>Delivery</small><b>'+DM[o.dm].n+'</b></div><div><small>Delivery Charge</small><b>'+(o.dm=="p"?"—":o.dc?"Yes":"No")+'</b></div><div><small>Payment</small><b>'+PM[o.pm].n+'</b></div><div><small>Invoice Month</small><b>'+(o.pm=="mon"&&o.iv?ymL(o.iv):"—")+'</b></div><div><small>Pack On</small><b>'+(o.sd?dLabel(o.sd)+(o.sd>ds()?' · in '+sdDays(o.sd):''):'As Soon As Possible')+'</b>'+(isR()&&o.s=="n"?'<button class="chip" style="margin-top:6px" onclick="sdSheet(\''+o.id+'\')">'+I("cal",13)+(o.sd?'Change':'Schedule')+'</button>':'')+'</div></div>'
  +(o.nt?'<div class="note">'+esc(o.nt)+'</div>':"")+(o.ed?'<div style="font-size:11px;color:var(--mu);margin-top:8px">Edited by '+esc(uN(o.ed.u))+' · '+whenS(o.ed.t)+'</div>':"")+'</div>';
  h+='<div class="row2" style="margin-bottom:4px"><button class="ob" style="height:48px;border-color:var(--acln);color:var(--ac)" onclick="prJob(\''+o.id+'\')">'+I("file",17)+'Print Job Order</button><button class="ob" style="height:48px" onclick="waJob(\''+o.id+'\')">'+I("wa",17)+'WhatsApp</button></div>';
  h+='<div class="sec"><h2>Status</h2>'+(isR()&&o.s!="n"&&o.s!="x"?'<button onclick="undoS(\''+o.id+'\')">'+I("undo",13)+' Undo Last Step</button>':"")+'</div><div class="card" style="padding:16px 14px 2px"><div class="tl">';
@@ -632,7 +746,7 @@ function prJob(id){var o=S.od[id];if(!o)return;var tp=0,rows=(o.it||[]).map(func
  +'<div class="jg"><div><small>Client</small><b>'+esc(o.cn)+'</b>'+(cl.ph?'<span>'+esc(cl.ph)+'</span>':"")+(cl.ar?'<span>'+esc(cl.ar)+'</span>':"")+'</div><div><small>Ordered By</small><b>'+esc(uN(o.by))+'</b></div><div><small>Delivery</small><b>'+DM[o.dm].n+'</b><span>'+(o.dm=="p"?"—":o.dc?"+ Delivery Charge":"No Delivery Charge")+'</span></div><div><small>Payment</small><b>'+PM[o.pm].n+'</b>'+(o.pm=="mon"&&o.iv?'<span>Invoice: '+ymL(o.iv)+'</span>':"")+'</div></div>'
  +'<table><thead><tr><th>#</th><th>Coffee</th><th>Pack Size</th><th class="n">Packs</th><th class="n">Kg</th><th>Bag</th><th>Sticker</th><th class="ck">Done</th></tr></thead><tbody>'+rows+'</tbody><tfoot><tr><td></td><td colspan="2">Total</td><td class="n">'+tp+'</td><td class="n">'+kgS(oG(o))+'</td><td colspan="3"></td></tr></tfoot></table>'
  +(o.nt?'<div class="jn"><small>Note</small>'+esc(o.nt)+'</div>':"")
- +'<div class="js">'+["Roasted By","Packed By","Checked By",o.dm=="p"?"Collected By":"Delivered By"].map(function(t){return'<div><small>'+t+'</small><i></i><span>Name · Date</span></div>'}).join("")+'</div>'
+ +'<div class="js">'+["Prepared By","Packed By","Checked By",o.dm=="p"?"Collected By":"Delivered By"].map(function(t){return'<div><small>'+t+'</small><i></i><span>Name · Date</span></div>'}).join("")+'</div>'
  +'<div class="jf">Printed '+dLabel(ds())+' '+new Date().getFullYear()+' · '+tmS(Date.now())+' · Status: '+stN(o)+'</div></div>';
  var p=$("prt");p.innerHTML=h;setTimeout(function(){try{window.print()}catch(e){toast("Printing is not available on this device")}},120)}
 
@@ -641,7 +755,7 @@ var D=lget("wo_dr",null);
 function dSave(){lset("wo_dr",D)}
 function blank(){return{c:"",cn:"",it:[],dm:"",dc:1,pm:"",iv:ymOf(Date.now()),nt:"",tr:0}}
 function newOrder(cid){if(!D||D.id||cid){D=blank();if(cid&&S.cl[cid]){D.c=cid;D.cn=S.cl[cid].n}}dSave();if(V=="new"){render();return}go("new")}
-function editOrder(id){var o=S.od[id];if(!canEdit(o)){toast("This order can no longer be edited");return}D={id:id,c:o.c,cn:o.cn,it:JSON.parse(JSON.stringify(o.it||[])),dm:o.dm,dc:o.dc?1:0,pm:o.pm,iv:o.iv||ymOf(Date.now()),nt:o.nt||"",tr:0};dSave();go("new")}
+function editOrder(id){var o=S.od[id];if(!canEdit(o)){toast("This order can no longer be edited");return}D={id:id,c:o.c,cn:o.cn,it:JSON.parse(JSON.stringify(o.it||[])),dm:o.dm,dc:o.dc?1:0,pm:o.pm,iv:o.iv||ymOf(Date.now()),nt:o.nt||"",sd:o.sd||"",tr:0};dSave();go("new")}
 function repeatOrder(id){var o=S.od[id];D=blank();D.c=o.c;D.cn=o.cn;D.it=JSON.parse(JSON.stringify(o.it||[]));D.dm=o.dm;D.dc=o.dc?1:0;D.pm=o.pm;dSave();if(V=="new")render();else go("new");toast("Copied from "+ono(o)+" · check and send")}
 function repLast(){var l=lastOf(D.c);if(!l)return;var c=D.c,cn=D.cn,nt=D.nt;D=blank();D.c=c;D.cn=cn;D.nt=nt;D.it=JSON.parse(JSON.stringify(l.it||[]));D.dm=l.dm;D.dc=l.dc?1:0;D.pm=l.pm;dSave();render(1);toast("Last order copied · "+dayS(l.t))}
 function dMiss(){var m={};if(!D.c)m.c=1;if(!D.it.length)m.it=1;if(!D.dm)m.dm=1;if(!D.pm)m.pm=1;return m}
@@ -660,6 +774,7 @@ VW.new=function(){if(!D)D=blank();var m=dMiss(),t=D.tr?m:{},g=D.it.reduce(functi
  h+='<div class="lbl">Payment Method <span class="rq">*</span></div><div class="opts o2'+(t.pm?" miss":"")+'">'+PMO.map(function(k){return'<button class="op'+(D.pm==k?" on":"")+'" onclick="D.pm=\''+k+'\';dSave();render(1)">'+I(PM[k].ic,18)+PM[k].n+'</button>'}).join("")+'</div>';
  if(t.pm)h+='<div class="err">'+I("alert",14)+'Choose the payment method</div>';
  if(D.pm=="mon"){var cm=ymOf(Date.now()),ms=[ymAdd(cm,-1),cm,ymAdd(cm,1)];if(ms.indexOf(D.iv)<0)ms.push(D.iv);h+='<div class="card p0" style="margin-top:8px"><div class="tgl"><span>Invoice Month<small>This order goes on this monthly invoice</small></span><select class="chip sel" onchange="D.iv=this.value;dSave()">'+ms.map(function(x){return'<option value="'+x+'"'+(x==D.iv?" selected":"")+'>'+ymL(x)+'</option>'}).join("")+'</select></div></div>'}
+ h+=sdH();
  h+='<div class="lbl">Note</div><div class="inp"><textarea id="dnt" rows="2" placeholder="Optional · e.g. deliver before 10 AM" oninput="D.nt=this.value;dSave()">'+esc(D.nt)+'</textarea></div>';
  var ok=!Object.keys(m).length;
  h+='<button class="btn'+(ok?"":" off")+'" style="margin-top:18px" onclick="sendOrder()">'+I("send",18)+(D.id?"Save Changes":"Send Order")+(g?" · "+kgS(g)+" kg":"")+'</button>';
@@ -669,10 +784,10 @@ function nextNo(){var mx=0;odL().forEach(function(o){if(+o.no>mx)mx=+o.no});retu
 function sendOrder(){var m=dMiss();if(Object.keys(m).length){D.tr=1;dSave();render(1);var e=document.querySelector(".miss,.err");if(e)e.scrollIntoView({behavior:"smooth",block:"center"});return}
  var now=Date.now(),cl=S.cl[D.c],cn=cl?cl.n:D.cn,nt=(D.nt||"").trim(),it=D.it.map(function(x){return{f:x.f,fn:x.fn,z:x.z,q:+x.q,b:x.b,k:x.k}});
  if(D.id){var o=S.od[D.id];if(!canEdit(o)){toast("This order was already confirmed. It can't be edited now");D=null;dSave();go("det",o.id,1);return}
-  var id=D.id;put("od/"+id+"/c",D.c);put("od/"+id+"/cn",cn);put("od/"+id+"/it",it);put("od/"+id+"/dm",D.dm);put("od/"+id+"/dc",D.dm!="p"&&D.dc?1:0);put("od/"+id+"/pm",D.pm);put("od/"+id+"/iv",D.pm=="mon"?D.iv:null);put("od/"+id+"/nt",nt||null);put("od/"+id+"/ed",{t:now,u:U});
+  var id=D.id;put("od/"+id+"/c",D.c);put("od/"+id+"/cn",cn);put("od/"+id+"/it",it);put("od/"+id+"/dm",D.dm);put("od/"+id+"/dc",D.dm!="p"&&D.dc?1:0);put("od/"+id+"/pm",D.pm);put("od/"+id+"/iv",D.pm=="mon"?D.iv:null);put("od/"+id+"/nt",nt||null);put("od/"+id+"/sd",D.sd&&D.sd>ds()?D.sd:null);put("od/"+id+"/ed",{t:now,u:U});
   D=null;dSave();toast("Changes saved");go("det",id,1);return}
- var id2="o"+now.toString(36)+Math.random().toString(36).slice(2,6),o2={id:id2,no:nextNo(),t:now,by:U,c:D.c,cn:cn,it:it,dm:D.dm,dc:D.dm!="p"&&D.dc?1:0,pm:D.pm,s:"n"};if(D.pm=="mon")o2.iv=D.iv;if(nt)o2.nt=nt;
- put("od/"+id2,o2);D=null;dSave();toast("Order sent · "+cn);chime(1);go("det",id2,1)}
+ var id2="o"+now.toString(36)+Math.random().toString(36).slice(2,6),o2={id:id2,no:nextNo(),t:now,by:U,c:D.c,cn:cn,it:it,dm:D.dm,dc:D.dm!="p"&&D.dc?1:0,pm:D.pm,s:"n"};if(D.pm=="mon")o2.iv=D.iv;if(nt)o2.nt=nt;if(D.sd&&D.sd>ds())o2.sd=D.sd;
+ put("od/"+id2,o2);D=null;dSave();toast(o2.sd?"Order sent · pack on "+dLabel(o2.sd):"Order sent · "+cn);chime(1);go("det",id2,1)}
 
 /* add / edit coffee line */
 var IT=null;
@@ -756,27 +871,102 @@ VW.cld=function(id){var c=S.cl[id];if(!c)return hdr("Client","Not Found",{back:1
  return h};
 function clDel(id){var c=S.cl[id],n=clOrders(id).length;cfm("Delete “"+c.n+"” from the client list?"+(n?" Their "+n+" past order"+(n>1?"s stay":" stays")+" in the history.":""),function(){put("cl/"+id,null);back();toast("Client deleted")},"Delete",1)}
 
-/* ---------- Roast plan ---------- */
-var RPF={inc:1};
-VW.rp=function(){var act=odL().filter(function(o){return(RPF.inc?["n","c","r"]:["c","r"]).indexOf(o.s)>=0}),td=ds();
- var pg=act.reduce(function(a,o){return a+oG(o)},0),rg=act.filter(function(o){return o.s=="r"}).reduce(function(a,o){return a+oG(o)},0),nn=act.filter(function(o){return o.s=="n"}).length;
- var done=odL().filter(function(o){var h=o.h&&o.h.p;return h&&dOf(h.t)==td&&o.s!="x"}),dg=done.reduce(function(a,o){return a+oG(o)},0);
- var by={},bags={};act.forEach(function(o){(o.it||[]).forEach(function(x){var k=x.f||x.fn,b=by[k]=by[k]||{n:x.fn,g:0,cl:{},z:{},L:[]};b.g+=iG(x);b.cl[o.c]=1;b.z[x.z]=(b.z[x.z]||0)+(+x.q);b.L.push({o:o,x:x});var bk=x.b+x.k+x.z;bags[bk]=(bags[bk]||0)+(+x.q)})});
- var L=Object.keys(by).map(function(k){return by[k]}).sort(function(a,b){return b.g-a.g}),mx=L.length?L[0].g:1;
- var h=hdr("Windmill · Production","Roast Plan");
- h+='<div class="hero"><small>To Roast · '+(RPF.inc?"All Open Orders":"Confirmed Only")+'</small><div class="big"><b>'+kgS(pg)+' kg</b><span>'+act.length+' order'+(act.length==1?"":"s")+'</span></div><div class="bar"><i style="width:'+(pg?Math.round(rg/pg*100):0)+'%"></i></div><div class="sub"><span>Roasting <b>'+kgS(rg)+' kg</b></span><span>Packed Today <b>'+kgS(dg)+' kg</b></span>'+(nn?'<span>To Confirm <b>'+nn+'</b></span>':"")+'</div></div>';
- h+='<div class="card p0"><button class="tgl" onclick="RPF.inc=RPF.inc?0:1;render(1)"><span>Include Unconfirmed Orders<small>New orders not yet confirmed</small></span><span class="sw'+(RPF.inc?" on":"")+'"></span></button></div>';
- if(!L.length)return h+'<div class="card empty"><b>Nothing To Roast</b>All open orders are packed.</div>';
- h+='<div class="sec"><h2>By Coffee</h2><button onclick="shareIt(rpTxt())">'+I("share",13)+' Share List</button></div><div class="card p0">';
- h+=L.map(function(b,i){var zs=SZO.filter(function(z){return b.z[z]}).map(function(z){return b.z[z]+" × "+SZ[z].n}).join(" · "),n=Object.keys(b.cl).length;
-  return'<button class="li" style="display:block" onclick="var e=$(\'rpx'+i+'\');e.style.display=e.style.display==\'none\'?\'block\':\'none\'"><span style="display:flex;gap:10px;align-items:center"><span class="nm">'+esc(b.n)+'<small>'+n+' client'+(n>1?"s":"")+' · '+zs+'</small><span class="bar"><i style="width:'+Math.round(b.g/mx*100)+'%"></i></span></span><span class="k">'+kgS(b.g)+'<small> kg</small></span></span></button>'
-  +'<div id="rpx'+i+'" style="display:none;padding:0 0 10px">'+b.L.map(function(r){return'<div class="it" style="padding:6px 2px;border-top:1px dashed var(--ln)" onclick="go(\'det\',\''+r.o.id+'\')"><span>'+esc(r.o.cn)+'<small>'+esc(itTxt(r.x))+' · '+BAG[r.x.b].n+' · '+STK[r.x.k].n+'</small></span><span class="sb s-'+r.o.s+'" style="align-self:center">'+stN(r.o)+'</span></div>'}).join("")+'</div>'}).join("")+'</div>';
- var bl=Object.keys(bags).sort(function(a,b){return bags[b]-bags[a]});
- h+='<div class="sec"><h2>Packing List</h2></div><div class="card p0">'+bl.map(function(k){return'<div class="li"><span class="sq '+k.charAt(0)+'"></span><span class="nm">'+BAG[k.charAt(0)].n+' · '+STK[k.charAt(1)].n+'<small>'+SZ[k.slice(2)].n+' packs</small></span><span class="k">'+bags[k]+'<small> packs</small></span></div>'}).join("")+'</div>';
- var nl=act.filter(function(o){return o.s=="n"});if(nl.length&&isR())h+='<div class="sec"><h2>To Confirm · '+nl.length+'</h2></div>'+nl.sort(function(a,b){return a.t-b.t}).map(function(o){return'<div class="card oc" style="display:flex;align-items:center;gap:10px" onclick="go(\'det\',\''+o.id+'\')"><span class="cav">'+esc(ini1(o.cn))+'</span><span class="tt" style="min-width:0;flex:1"><h3 style="font-size:17px">'+esc(o.cn)+'</h3><span class="by">'+esc(uN(o.by))+' · '+kgS(oG(o))+' kg · '+tmS(o.t)+'</span></span><button class="sb2" onclick="event.stopPropagation();adv(\''+o.id+'\')">'+I("check",14)+'Confirm</button></div>'}).join("");
+/* ---------- Beans Report: what went out each month ---------- */
+var BRF={ym:ymOf(Date.now())};
+function outT(o){var h=o.h||{},x=o.dm=="p"?(h.d||h.o):(h.o||h.d);return x?x.t:0}
+function brData(ym){var L=odL().filter(function(o){return o.s!="x"&&(o.s=="o"||o.s=="d")&&outT(o)&&ymOf(outT(o))==ym}),R={g:0,n:L.length,q:0,cat:{},bag:{},stk:{},cl:{}};
+ L.forEach(function(o){R.cl[o.c]=1;(o.it||[]).forEach(function(x){var c=S.cof[x.f],cat=(c&&c.c)||"Other",g=iG(x),C=R.cat[cat]=R.cat[cat]||{g:0,cf:{}},F=C.cf[x.fn]=C.cf[x.fn]||{g:0,z:{}};
+  R.g+=g;R.q+=+x.q;C.g+=g;F.g+=g;F.z[x.z]=(F.z[x.z]||0)+(+x.q);var bk=x.b+"|"+x.z;R.bag[bk]=(R.bag[bk]||0)+(+x.q);R.stk[x.k]=(R.stk[x.k]||0)+(+x.q)})});
+ R.cats=Object.keys(R.cat).sort(function(a,b){return R.cat[b].g-R.cat[a].g});return R}
+function zTxt(z){return SZO.filter(function(k){return z[k]}).map(function(k){return z[k]+" × "+SZ[k].n}).join(" · ")}
+VW.br=function(){if(!isR())return VW.od();var R=brData(BRF.ym),cur=BRF.ym==ymOf(Date.now()),pend=odL().filter(function(o){return["n","c","r","p"].indexOf(o.s)>=0}),pg=pend.reduce(function(a,o){return a+oG(o)},0);
+ var h=hdr("Production · Monthly","Beans Report");
+ h+='<div class="dnav"><button aria-label="Previous month" onclick="BRF.ym=ymAdd(BRF.ym,-1);render(1)">'+I("chev",18)+'</button><b>'+ymL(BRF.ym)+'</b><button aria-label="Next month" onclick="if(BRF.ym<ymOf(Date.now())){BRF.ym=ymAdd(BRF.ym,1);render(1)}"'+(cur?' disabled style="opacity:.35"':"")+'>'+I("chev2",18)+'</button></div>';
+ h+='<div class="hero"><small>Beans Out · '+ymL(BRF.ym)+'</small><div class="big"><b>'+kgS(R.g)+' kg</b><span>'+R.n+' order'+(R.n==1?"":"s")+' · '+R.q+' pack'+(R.q==1?"":"s")+' · '+Object.keys(R.cl).length+' client'+(Object.keys(R.cl).length==1?"":"s")+'</span></div>'+(cur&&pend.length?'<div class="sub"><span>Still to send now <b>'+kgS(pg)+' kg</b> · '+pend.length+' order'+(pend.length==1?"":"s")+'</span></div>':"")+'</div>';
+ h+='<div class="row2" style="grid-template-columns:1fr 1fr 1fr;margin-bottom:4px"><button class="ob" onclick="window.open(wa(brTxt()),\'_blank\')">'+I("wa",16)+'WhatsApp</button><button class="ob" onclick="brPrint()">'+I("file",16)+'Print</button><button class="ob" onclick="brCsv()">'+I("down2",16)+'Excel</button></div>';
+ if(!R.n)return h+'<div class="card empty"><b>No Beans Out</b>No orders were sent in '+ymL(BRF.ym)+'.</div>';
+ h+='<div class="sec"><h2>By Origin</h2><span class="mu" style="font-size:12px">'+R.cats.length+'</span></div>';
+ h+=R.cats.map(function(k){var C=R.cat[k],fs=Object.keys(C.cf).sort(function(a,b){return C.cf[b].g-C.cf[a].g});
+  return'<div class="card"><div style="display:flex;align-items:baseline;gap:10px"><b style="font:600 22px var(--serif);flex:1">'+esc(k)+'</b><span class="k" style="font:600 24px var(--serif)">'+kgS(C.g)+'<small style="font:600 11px var(--sans);color:var(--mu)"> kg</small></span></div><div class="bar"><i style="width:'+Math.round(C.g/R.g*100)+'%"></i></div><div style="font-size:11px;color:var(--mu);margin-top:4px">'+Math.round(C.g/R.g*100)+'% of all beans out</div>'
+  +'<div class="its" style="margin-top:10px">'+fs.map(function(n){var F=C.cf[n];return'<div class="it"><span>'+esc(n)+'<small>'+zTxt(F.z)+'</small></span><b>'+kgS(F.g)+' Kg</b></div>'}).join("")+'</div></div>'}).join("");
+ var bk=Object.keys(R.bag).sort(function(a,b){return R.bag[b]-R.bag[a]});
+ h+='<div class="sec"><h2>Bags Used</h2></div><div class="card p0">'+bk.map(function(k){var p=k.split("|");return'<div class="li"><span class="sq '+p[0]+'"></span><span class="nm">'+BAG[p[0]].n+'<small>'+SZ[p[1]].n+' bags</small></span><span class="k">'+R.bag[k]+'</span></div>'}).join("")+'</div>';
+ h+='<div class="sec"><h2>Stickers Used</h2></div><div class="card p0">'+STKO.filter(function(k){return R.stk[k]}).map(function(k){return'<div class="li"><span class="nm">'+STK[k].n+'</span><span class="k">'+R.stk[k]+'</span></div>'}).join("")+'</div>';
+ h+='<div class="shp" style="margin:12px 2px">Counts orders by the day they were sent out (picked up for Pickup orders). Cancelled orders are not counted.</div>';
  return h};
-function rpTxt(){var act=odL().filter(function(o){return(RPF.inc?["n","c","r"]:["c","r"]).indexOf(o.s)>=0}),by={};act.forEach(function(o){(o.it||[]).forEach(function(x){var b=by[x.fn]=by[x.fn]||{g:0,z:{}};b.g+=iG(x);b.z[x.z]=(b.z[x.z]||0)+(+x.q)})});
- return"WINDMILL Roast Plan · "+dLabel(ds())+"\n\n"+Object.keys(by).sort(function(a,b){return by[b].g-by[a].g}).map(function(n){var b=by[n];return n+" – "+kgS(b.g)+" kg ("+SZO.filter(function(z){return b.z[z]}).map(function(z){return b.z[z]+" × "+SZ[z].n}).join(", ")+")"}).join("\n")}
+function brTxt(){var R=brData(BRF.ym),L=["*WINDMILL – Beans Report*","*"+ymL(BRF.ym)+"*","","*Total Out:* "+kgS(R.g)+" kg · "+R.n+" orders · "+R.q+" packs"];
+ R.cats.forEach(function(k){var C=R.cat[k];L.push("");L.push("*"+k+" – "+kgS(C.g)+" kg*");Object.keys(C.cf).sort(function(a,b){return C.cf[b].g-C.cf[a].g}).forEach(function(n){var F=C.cf[n];L.push(n+" – "+kgS(F.g)+" kg ("+zTxt(F.z)+")")})});
+ var bk=Object.keys(R.bag);if(bk.length){L.push("");L.push("*Bags Used*");bk.forEach(function(k){var p=k.split("|");L.push(BAG[p[0]].n+" "+SZ[p[1]].n+" – "+R.bag[k])})}
+ return L.join("\n")}
+function brCsv(){var R=brData(BRF.ym),rows=[["Origin","Coffee","1 kg Packs","250 g Packs","200 g Packs","Total Kg"]];
+ R.cats.forEach(function(k){var C=R.cat[k];Object.keys(C.cf).sort(function(a,b){return C.cf[b].g-C.cf[a].g}).forEach(function(n){var F=C.cf[n];rows.push([k,n,F.z["1k"]||0,F.z["250"]||0,F.z["200"]||0,kgS(F.g)])});rows.push([k+" Total","","","","",kgS(C.g)])});
+ rows.push(["All Total","","","","",kgS(R.g)]);
+ var csv="﻿"+rows.map(function(r){return r.map(function(c){c=String(c);return/[",\n]/.test(c)?'"'+c.replace(/"/g,'""')+'"':c}).join(",")}).join("\r\n");dl(new Blob([csv],{type:"text/csv;charset=utf-8"}),"WINDMILL-Beans-Report-"+BRF.ym+".csv")}
+function brPrint(){var R=brData(BRF.ym),rows="";
+ R.cats.forEach(function(k){var C=R.cat[k];Object.keys(C.cf).sort(function(a,b){return C.cf[b].g-C.cf[a].g}).forEach(function(n,i){var F=C.cf[n];rows+='<tr><td>'+(i?"":'<b>'+esc(k)+'</b>')+'</td><td>'+esc(n)+'</td><td class="n">'+(F.z["1k"]||"")+'</td><td class="n">'+(F.z["250"]||"")+'</td><td class="n">'+(F.z["200"]||"")+'</td><td class="n">'+kgS(F.g)+'</td></tr>'});rows+='<tr class="st"><td colspan="5">'+esc(k)+' Total</td><td class="n">'+kgS(C.g)+'</td></tr>'});
+ var bags=Object.keys(R.bag).map(function(k){var p=k.split("|");return'<tr><td>'+BAG[p[0]].n+'</td><td>'+SZ[p[1]].n+'</td><td class="n">'+R.bag[k]+'</td></tr>'}).join("");
+ $("prt").innerHTML='<div class="jo"><div class="jh"><div class="jl"><div class="jm"></div><div><b>WINDMILL</b><small>Cafe &amp; Roastery</small></div></div><div class="jt"><small>Beans Report</small><b style="font:700 22px/1.1 var(--serif)">'+ymL(BRF.ym)+'</b><span>'+kgS(R.g)+' kg · '+R.n+' orders · '+R.q+' packs</span></div></div>'
+ +'<table style="margin-top:14px"><thead><tr><th>Origin</th><th>Coffee</th><th class="n">1 kg</th><th class="n">250 g</th><th class="n">200 g</th><th class="n">Kg</th></tr></thead><tbody>'+rows+'</tbody><tfoot><tr><td colspan="5">Total Beans Out</td><td class="n">'+kgS(R.g)+'</td></tr></tfoot></table>'
+ +(bags?'<table style="margin-top:18px;width:60%"><thead><tr><th>Bag</th><th>Size</th><th class="n">Used</th></tr></thead><tbody>'+bags+'</tbody></table>':"")
+ +'<div class="jf">Counts orders sent out in '+ymL(BRF.ym)+'. Printed '+dLabel(ds())+' '+new Date().getFullYear()+'</div></div>';
+ setTimeout(function(){try{window.print()}catch(e){toast("Printing is not available on this device")}},120)}
+
+/* ---------- Production Display: orders shown like a kitchen screen ---------- */
+P.grid='<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>';
+P.full='<path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/>';
+P.sound='<path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/>';
+function isP(){var m=me();return!!m&&(m.r=="r"||m.r=="a")}
+var KCOL=[{k:"new",n:"New Orders",t:"New",s:["n"],c:"kn"},{k:"pk",n:"Packing",t:"Packing",s:["c","r"],c:"kc"},{k:"rd",n:"Ready To Send",t:"Ready",s:["p"],c:"kr"}],KT="new",KSEEN=lget("wo_kseen",{}),WL=null;
+function kAge(t){var m=Math.max(0,Math.round((Date.now()-t)/6e4));return m<60?m+" min":Math.floor(m/60)+" h "+(m%60)+" min"}
+function kAgeC(t){var m=(Date.now()-t)/6e4;return m>=120?"late":m>=45?"warm":""}
+function kBtn(o){if(o.s=="n")return"Start Packing";if(o.s=="c"||o.s=="r")return"Packed";if(o.s=="p")return o.dm=="p"?"Ready For Pickup":"Sent";return""}
+function kTicket(o){var fresh=o.s=="n"&&!KSEEN[o.id]&&(Date.now()-o.t<9e5||o.sd==ds()),tp=0;(o.it||[]).forEach(function(x){tp+=+x.q});
+ return'<div class="kt'+(fresh?" fresh":"")+'" id="kt_'+o.id+'"><div class="kh"><span class="kno">'+ono(o).replace("WCR-","#")+'</span><span class="kage '+kAgeC(o.t)+'">'+I("clock",14)+kAge(o.t)+'</span>'+(isR()&&o.s=="n"?'<button class="kx" aria-label="Schedule" onclick="sdSheet(\''+o.id+'\')">'+I("cal",15)+'</button>':"")+(isR()&&o.s!="n"?'<button class="kx" aria-label="Move back" onclick="undoS(\''+o.id+'\')">'+I("undo",15)+'</button>':"")+'<button class="kx" aria-label="Open order" onclick="kOpen(\''+o.id+'\')">'+I("file",15)+'</button></div>'
+ +(o.sd&&o.s=="n"?'<div class="ksd">'+I("cal",14)+'Scheduled for today</div>':"")+'<div class="kcl" onclick="kOpen(\''+o.id+'\')">'+esc(o.cn)+'</div>'
+ +'<div class="kits">'+(o.it||[]).map(function(x){return'<div class="ki"><b>'+x.q+' × '+SZ[x.z].n+'</b><span>'+esc(x.fn)+'<em><i class="sq '+x.b+'"></i>'+BAG[x.b].s+' Bag · '+STK[x.k].n+'</em></span></div>'}).join("")+'</div>'
+ +(o.nt?'<div class="knote">'+I("alert",15)+esc(o.nt)+'</div>':"")
+ +'<div class="kft"><span>'+I(DM[o.dm].ic,15)+DM[o.dm].n+'</span><span>'+kgS(oG(o))+' kg · '+tp+' pack'+(tp==1?"":"s")+'</span></div>'
+ +'<div class="kby">By '+esc(uN(o.by))+' · '+tmS(o.t)+'</div>'
+ +(isR()?'<button class="kgo" onclick="kGo(\''+o.id+'\')">'+I("check",20)+kBtn(o)+'</button>':"")+'</div>'}
+function kGo(id){var e=$("kt_"+id);KSEEN[id]=1;lset("wo_kseen",KSEEN);if(e){e.classList.add("out");setTimeout(function(){adv(id)},220)}else adv(id)}
+VW.kds=function(){var L=odL().filter(function(o){return["n","c","r","p"].indexOf(o.s)>=0&&!sdWait(o)}).sort(function(a,b){return a.t-b.t}),cols=KCOL.map(function(c){return{c:c,l:L.filter(function(o){return c.s.indexOf(o.s)>=0})}}),d=new Date();
+ var h='<div class="kbar"><span class="mk"></span><div class="kbt"><small>WINDMILL · Production</small><b>Order Display</b></div><span class="kclock" id="kclk">'+tmS(Date.now())+'</span>'
+ +'<button class="kib" aria-label="Sound" onclick="NOTE=NOTE?0:1;lset(\'wo_snd\',NOTE);if(NOTE)chime(1);render(1)" style="'+(NOTE?"":"opacity:.4")+'">'+I("sound",19)+'</button><button class="kib" aria-label="Full screen" onclick="kFull()">'+I("full",19)+'</button>'+(KIOSK?'<button class="kib" aria-label="Menu" onclick="kMenu()">'+I("gear",19)+'</button>':"")+'</div>';
+ h+='<div class="ktabs">'+cols.map(function(x){return'<button class="'+x.c.c+(KT==x.c.k?" on":"")+'" onclick="KT=\''+x.c.k+'\';render(1)">'+x.c.t+'<i>'+x.l.length+'</i></button>'}).join("")+'</div>';
+ h+='<div class="kcols">'+cols.map(function(x){return'<section class="kcol '+x.c.c+(KT==x.c.k?" on":"")+'"><div class="kch"><b>'+x.c.n+'</b><i>'+x.l.length+'</i></div>'+(x.l.length?x.l.map(kTicket).join(""):'<div class="kempty">'+(x.c.k=="new"?"No new orders":x.c.k=="pk"?"Nothing to pack":"Nothing waiting to send")+'</div>')+'</section>'}).join("")+'</div>'+kDrawer();
+ return h};
+VAF.kds=function(){kWake();setTimeout(function(){var ch=0;document.querySelectorAll(".kt.fresh").forEach(function(e){var id=e.id.slice(3);if(!KSEEN[id]){KSEEN[id]=1;ch=1}});if(ch)lset("wo_kseen",KSEEN)},60000)};
+function kFull(){var b=document.body;if(b.classList.contains("kfs")){b.classList.remove("kfs");try{document.exitFullscreen&&document.fullscreenElement&&document.exitFullscreen()}catch(e){}}else{b.classList.add("kfs");try{document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen().catch(function(){})}catch(e){}}}
+document.addEventListener("fullscreenchange",function(){if(!document.fullscreenElement)document.body.classList.remove("kfs")});
+function kWake(){try{if(navigator.wakeLock&&!WL)navigator.wakeLock.request("screen").then(function(w){WL=w;w.addEventListener("release",function(){WL=null})}).catch(function(){})}catch(e){}}
+document.addEventListener("visibilitychange",function(){if(document.visibilityState=="visible"&&V=="kds")kWake()});
+setInterval(function(){if(V!="kds"||!U)return;var c=$("kclk");if(c)c.textContent=tmS(Date.now());if(!shOpen()){var a=document.activeElement;if(!(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName)))render(1)}},30000);
+/* ---------- Scheduled packing date ---------- */
+function sdDays(d){var n=Math.round((new Date(d+"T12:00:00")-new Date(ds()+"T12:00:00"))/864e5);return n<=0?"today":n==1?"1 day":n+" days"}
+function sdAdd(n){var d=new Date();d.setDate(d.getDate()+n);return ds(d)}
+function sdWait(o){return o&&o.s=="n"&&o.sd&&o.sd>ds()}
+function sdH(){var on=!!D.sd,min=sdAdd(1);return'<div class="lbl">When To Pack</div><div class="opts o2"><button class="op'+(on?"":" on")+'" onclick="D.sd=\'\';dSave();render(1)">'+I("clock",17)+'As Soon As Possible</button><button class="op'+(on?" on":"")+'" onclick="D.sd=D.sd||\''+sdAdd(7)+'\';dSave();render(1)">'+I("cal",17)+'Pick A Date</button></div>'
+ +(on?'<div class="card p0" style="margin-top:8px"><div class="tgl"><span>Pack On<small>Production starts this order on this day</small></span><input type="date" class="chip" min="'+min+'" value="'+esc(D.sd)+'" onchange="D.sd=this.value;dSave()"></div></div><div class="mini" style="margin-top:8px">'+[[1,"Tomorrow"],[3,"In 3 Days"],[7,"Next Week"]].map(function(x){return'<button class="chip" onclick="D.sd=\''+sdAdd(x[0])+'\';dSave();render(1)">'+x[1]+'</button>'}).join("")+'</div>':"")}
+function sdSheet(id){var o=S.od[id];if(!o)return;sheet(sht("Schedule Packing",esc(o.cn)+" · "+ono(o))+'<div class="lbl">Pack On</div><div class="inp"><input id="sdi" type="date" min="'+sdAdd(1)+'" value="'+esc(o.sd&&o.sd>ds()?o.sd:sdAdd(7))+'"></div><div class="mini" style="margin-top:10px">'+[[1,"Tomorrow"],[3,"In 3 Days"],[7,"Next Week"],[14,"In 2 Weeks"]].map(function(x){return'<button class="chip" onclick="$(\'sdi\').value=\''+sdAdd(x[0])+'\'">'+x[1]+'</button>'}).join("")+'</div>'
+ +'<button class="btn" style="margin-top:16px" onclick="sdSet(\''+id+'\',$(\'sdi\').value)">'+I("cal",18)+'Save Date</button>'+(o.sd?'<button class="ob" style="margin-top:8px" onclick="sdSet(\''+id+'\',\'\')">'+I("check",16)+'Start Now Instead</button>':""))}
+function sdSet(id,d){var o=S.od[id];if(!o)return;if(d&&d<=ds()){toast("Choose a day after today");return}put("od/"+id+"/sd",d||null);cs();toast(d?"Pack on "+dLabel(d):"Moved to New Orders");render(1)}
+var KDR=0;
+function kDrawer(){var L=odL().filter(sdWait).sort(function(a,b){return a.sd<b.sd?-1:a.sd>b.sd?1:a.t-b.t}),n=L.length,last="";
+ var h='<button class="kpop'+(n?"":" none")+'" onclick="KDR=1;render(1)" aria-label="Scheduled orders">'+I("cal",20)+'<b>'+n+'</b><span>Scheduled</span></button>';
+ h+='<div class="kdim'+(KDR?" on":"")+'" onclick="KDR=0;render(1)"></div><aside class="kdr'+(KDR?" on":"")+'"><div class="kdh"><div><small>Waiting For Their Day</small><b>Scheduled · '+n+'</b></div><button class="kx" aria-label="Close" onclick="KDR=0;render(1)">'+I("x",18)+'</button></div>';
+ if(!n)h+='<div class="kempty">No scheduled orders</div>';
+ h+=L.map(function(o){var g="";if(o.sd!=last){last=o.sd;g='<div class="kdg">'+dLabel(o.sd)+'<span>in '+sdDays(o.sd)+'</span></div>'}var tp=0;(o.it||[]).forEach(function(x){tp+=+x.q});
+  return g+'<div class="kds2"><div class="kd1"><b>'+esc(o.cn)+'</b><span>'+ono(o).replace("WCR-","#")+'</span></div><div class="kd2">'+(o.it||[]).map(function(x){return x.q+' × '+SZ[x.z].n+' '+esc(x.fn)}).join("<br>")+'</div><div class="kd3"><span>'+kgS(oG(o))+' kg · '+tp+' packs · By '+esc(uN(o.by))+'</span></div>'
+  +(isR()?'<div class="kd4"><button onclick="sdSheet(\''+o.id+'\')">'+I("cal",15)+'Change Date</button><button class="g" onclick="sdSet(\''+o.id+'\',\'\')">'+I("check",15)+'Start Now</button></div>':"")+'</div>'}).join("");
+ return h+'</aside>'}
+/* ---------- Display page (display.html): only the order screen ---------- */
+function kOpen(id){if(!KIOSK){go("det",id);return}var o=S.od[id];if(!o)return;var tp=0;(o.it||[]).forEach(function(x){tp+=+x.q});
+ sheet(sht(o.cn,ono(o)+" · "+whenS(o.t)+" · By "+esc(uN(o.by)))+'<div class="its" style="margin-top:6px">'+(o.it||[]).map(function(x){return'<div class="it" style="padding:7px 0"><span><b style="font:600 15px var(--sans)">'+x.q+' × '+SZ[x.z].n+' '+esc(x.fn)+'</b><small>'+BAG[x.b].n+' · '+STK[x.k].n+'</small></span><b>'+kgS(iG(x))+' Kg</b></div>'}).join("")+'</div>'
+ +'<div class="kv" style="margin-top:12px"><div><small>Delivery</small><b>'+DM[o.dm].n+'</b></div><div><small>Status</small><b>'+esc(stN(o))+'</b></div><div><small>Total</small><b>'+kgS(oG(o))+' kg · '+tp+' packs</b></div><div><small>Pack On</small><b>'+(o.sd?dLabel(o.sd):"As Soon As Possible")+'</b></div></div>'
+ +(o.nt?'<div class="note">'+esc(o.nt)+'</div>':"")+'<button class="btn" style="margin-top:14px" onclick="cs();prJob(\''+o.id+'\')">'+I("file",18)+'Print Job Order</button>')}
+function kMenu(){var m=me();sheet(sht("Display Settings",esc(m.n)+" · "+ROLE[m.r])+'<div class="card p0" style="margin-top:8px"><button class="tgl" onclick="NOTE=NOTE?0:1;lset(\'wo_snd\',NOTE);if(NOTE)chime(1);kMenu()"><span>Sound For New Orders</span><span class="sw'+(NOTE?" on":"")+'"></span></button><button class="tgl" onclick="cs();kFull()"><span>Full Screen</span>'+I("full",18)+'</button><button class="tgl" onclick="location.reload()"><span>Refresh</span>'+I("repeat",18)+'</button></div><button class="ob red" style="margin-top:12px" onclick="cfm(\'Log out of this display?\',doOut,\'Log Out\')">'+I("out",16)+'Log Out</button>')}
+function kNoP(){return'<div class="lg">'+brand()+'<div class="lgc"><h2>Production Only</h2><p>This screen is for the Production Team. Please sign in with a Production Team login.</p><button class="btn" style="margin-top:14px" onclick="doOut()">Sign In Again</button></div></div>'}
+if(KIOSK)document.documentElement.classList.add("kiosk");
 
 /* ---------- Reports (admin) ---------- */
 var RF={ym:ymOf(Date.now()),t:"ov"};
@@ -836,7 +1026,7 @@ VW.team=function(){if(!isA())return VW.st();var l=Object.keys(S.users).map(funct
  var h=hdr("Manager Settings","Team &amp; Passwords",{back:1,right:""});
  h+='<button class="btn" style="margin-bottom:12px" onclick="tmSheet()">'+I("plus",18)+'Add Team Member</button>';
  ["s","r"].forEach(function(r){var g=l.filter(function(u){return(u.r=="a"?"r":u.r)==r});if(!g.length)return;h+='<div class="grp">'+ROLE[r]+' · '+g.length+'</div><div class="card p0">'+g.map(function(u){var n=odL().filter(function(o){return o.by==u.id}).length;return'<button class="li" onclick="tmSheet(\''+u.id+'\')"><span class="av" style="width:36px;height:36px;font-size:12px">'+esc(ini(u.n))+'</span><span class="nm">'+esc(u.n)+(u.id==U?' <span class="tg">You</span>':"")+'<small>@'+esc(u.u)+(u.pin?' · Password: '+esc(u.pin):'')+' · '+n+' order'+(n==1?"":"s")+'</small></span>'+I("chev2",16)+'</button>'}).join("")+'</div>'});
- h+='<div class="shp" style="margin:12px 2px">Sales Team: place orders. Production Team: confirm orders, print job orders and update Roasting → Packed → Delivered. Manager Settings (your password): team, passwords, coffee list, clients and reports.</div>';
+ h+='<div class="shp" style="margin:12px 2px">Sales Team: place orders. Production Team: confirm orders, print job orders, pack and send them, and see the monthly Beans Report. Manager Settings (your password): team, passwords, coffee list, clients and reports.</div>';
  return h};
 var TMR="s";
 function tmSheet(id){var u=id?S.users[id]:{n:"",u:"",r:"s"};TMR=u.r=="a"?"r":u.r;sheet('<div id="tms">'+tmH(id)+'</div>')}

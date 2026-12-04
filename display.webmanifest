@@ -1,0 +1,31 @@
+{
+  "name": "WINDMILL – Order Display",
+  "short_name": "WM Display",
+  "start_url": "./display.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121010",
+  "theme_color": "#121010",
+  "icons": [
+    {
+      "src": "orders-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "orders-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "orders-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "description": "WINDMILL – client orders, roast plan and delivery tracking",
+  "id": "./display.html"
+}
